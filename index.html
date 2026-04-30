@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Makanan - Foodie</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Foodie</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#rekomendasi" class="nav-link">Rekomendasi</a></li>
+                    <li><a href="#kategori" class="nav-link">Kategori</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Temukan Makanan Favoritmu</h1>
+                <p class="hero-subtitle">Rekomendasi makanan terbaik berdasarkan selera dan lokasimu</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="Cari makanan favoritmu..." class="search-input">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Makanan">
+            </div>
+        </div>
+    </section>
+
+    <!-- Rekomendasi Section -->
+    <section id="rekomendasi" class="rekomendasi">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rekomendasi Hari Ini</h2>
+                <p>Temukan rekomendasi makanan terbaik untukmu</p>
+            </div>
+            <div class="rekomendasi-grid">
+                <div class="food-card featured">
+                    <div class="card-badge">Recommended</div>
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nasi Goreng">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Nasi Goreng Spesial</h3>
+                            <span class="price">Rp 25.000</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8 (1.234)</span>
+                        </div>
+                        <p class="card-desc">Nasi goreng dengan bumbu spesial dan topping ayam suwir</p>
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </div>
+                </div>
+                <!-- Tambahkan lebih banyak card -->
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1579586140626-5988118eb69c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Ayam Bakar">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Ayam Bakar Madu</h3>
+                            <span class="price">Rp 35.000</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (987)</span>
+                        </div>
+                        <p class="card-desc">Ayam bakar dengan bumbu madu asli yang gurih manis</p>
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sate Ayam">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Sate Ayam Bumbu Kacang</h3>
+                            <span class="price">Rp 28.000</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7 (2.145)</span>
+                        </div>
+                        <p class="card-desc">Sate ayam empuk dengan bumbu kacang yang kental</p>
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Section -->
+    <section id="kategori" class="kategori">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pilih Kategori Favorit</h2>
+                <p>Jelajahi berbagai jenis makanan lezat</p>
+            </div>
+            <div class="kategori-grid">
+                <div class="kategori-card">
+                    <i class="fas fa-drumstick-bite"></i>
+                    <h3>Ayam & Bebek</h3>
+                    <span>25+ Menu</span>
+                </div>
+                <div class="kategori-card">
+                    <i class="fas fa-fish"></i>
+                    <h3>Seafood</h3>
+                    <span>18+ Menu</span>
+                </div>
+                <div class="kategori-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Nasi & Mie</h3>
+                    <span>42+ Menu</span>
+                </div>
+                <div class="kategori-card">
+                    <i class="fas fa-cookie-bite"></i>
+                    <h3>Dessert</h3>
+                    <span>15+ Menu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Foodie</span>
+                    </div>
+                    <p>Temukan makanan favoritmu dengan mudah</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Rekomendasi</a></li>
+                        <li><a href="#">Kategori</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Foodie. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
